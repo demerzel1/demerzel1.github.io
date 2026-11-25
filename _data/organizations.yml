@@ -49,3 +49,7 @@ dhu:
   label: Donghua University
   url: https://www.dhu.edu.cn/
   logo: /images/logos/dhu.png
+wasp:
+  label: WASP
+  url: https://wasp-sweden.org/
+  logo: /images/logos/wasp.svg

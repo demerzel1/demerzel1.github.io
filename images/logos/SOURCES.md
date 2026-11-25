@@ -9,6 +9,7 @@ Downloaded from the institutions’ public websites for identification in the ow
 | chalmers.svg | [Chalmers homepage](https://www.chalmers.se/en/), inline header wordmark. Official currentColor resolved to the website’s purple #472dbe. |
 | chalmers-emblem.svg | [Chalmers emblem](https://www.chalmers.se/_next/static/media/chalmers-emblem-white.11pif_jbe56ne.svg), displayed on the official purple background. |
 | gu.svg | [University of Gothenburg homepage](https://www.gu.se/en), `logo-en` SVG symbol exported as a standalone SVG. |
+| wasp.svg | [WASP official website logo](https://wasp-sweden.org/wp-content/themes/wasp/assets/img/wasp_logotype_grey.svg), retrieved November 2026; original SVG retained. |
 | ssf.svg | [SSF English logo](https://strategiska.se/app/themes/stratresearch/assets/images/logotype-mobile-en_US.svg). |
 | honor.svg | [HONOR wordmark](https://www-file.honor.com/content/dam/honor/common/logo/honor-logo-black.svg). |
 | didi.svg | [DiDi English logo](https://website.didiglobal.com/dist/media/logo-en.cdc5b041.svg), referenced by the official website bundle. |

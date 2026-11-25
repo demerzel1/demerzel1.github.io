@@ -26,12 +26,16 @@ redirect_from:
   </div>
   <p class="muted">My background spans robotics, autonomous driving, 3D perception, and multi-modal learning.</p>
   <div class="affiliation-logos" aria-label="Research institutions and funding">
-    {% for key in profile.affiliations %}
+    {% for row in profile.affiliation_rows %}
+    <div class="affiliation-row{% if forloop.last %} affiliation-row--programs{% endif %}">
+    {% for key in row %}
     {% assign org = site.data.organizations[key] %}
     <a class="affiliation-logo" href="{{ org.url }}">
       <img src="{{ org.logo | relative_url }}" alt="" width="144" height="52">
       <span>{{ org.label }}</span>
     </a>
+    {% endfor %}
+    </div>
     {% endfor %}
   </div>
 </section>

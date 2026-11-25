@@ -14,7 +14,7 @@ emails:
 intro: I’m an Industrial PhD Student at Einride and a Doctoral Researcher at Chalmers and the University of Gothenburg, with a current research focus on AI agents.
 about:
   - >-
-      I am an Industrial PhD Student at Einride, working with the Department of Computer Science and Engineering at Chalmers and the University of Gothenburg, supported by the Swedish Foundation for Strategic Research (SSF). My PhD is supervised by <a href="https://www.nrgeas.eu/berger-cv/">Prof. Dr. Christian Berger</a> and <a href="https://scholar.google.com/citations?user=Vu8V-loAAAAJ&amp;hl=it">Dr. Taigo Maria Bonanni</a>. My current research focuses on AI agents.
+      I am an Industrial PhD Student at Einride, working with the Department of Computer Science and Engineering at Chalmers and the University of Gothenburg, funded by the Swedish Foundation for Strategic Research (SSF). My PhD is affiliated with <a href="https://wasp-sweden.org/">WASP</a> (Wallenberg AI, Autonomous Systems and Software Program). My PhD is supervised by <a href="https://www.nrgeas.eu/berger-cv/">Prof. Dr. Christian Berger</a> and <a href="https://scholar.google.com/citations?user=Vu8V-loAAAAJ&amp;hl=it">Dr. Taigo Maria Bonanni</a>. My current research focuses on AI agents.
   - >-
       Previously, I was a Principal Engineer in Robotics at HONOR and a Senior Machine Learning Engineer at DiDi Voyager.
   - >-
@@ -26,7 +26,9 @@ links:
     url: https://scholar.google.com/citations?user=ECBIFj0AAAAJ&hl=en
   - label: GitHub
     url: https://github.com/demerzel1
-affiliations: [einride, chalmers, gu, ssf]
+affiliation_rows:
+  - [einride, chalmers, gu]
+  - [ssf, wasp]
 focus:
   - AI agents
   - Robotics
