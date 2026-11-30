@@ -2,7 +2,7 @@
 layout: profile
 permalink: /
 title: About
-description: Zhaoxin Meng is an Industrial PhD Student at Einride and Doctoral Researcher at Chalmers and the University of Gothenburg in Gothenburg, Sweden. Current research focuses on AI agents.
+description: Zhaoxin Meng is an Industrial PhD Student at Einride and Doctoral Researcher at Chalmers and the University of Gothenburg in Gothenburg, Sweden. Current research focuses on AI agents, autonomous driving, and embodied intelligence.
 redirect_from:
   - /about/
   - /about.html

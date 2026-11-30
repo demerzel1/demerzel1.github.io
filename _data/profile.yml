@@ -11,10 +11,10 @@ emails:
     address: zxmeng98@gmail.com
   - label: University
     address: zhaoxinm@chalmers.se
-intro: I’m an Industrial PhD Student at Einride and a Doctoral Researcher at Chalmers and the University of Gothenburg, with a current research focus on AI agents.
+intro: I’m an Industrial PhD Student at Einride and a Doctoral Researcher at Chalmers and the University of Gothenburg, with a current research focus on AI agents, autonomous driving, and embodied intelligence.
 about:
   - >-
-      I am an Industrial PhD Student at Einride, working with the Department of Computer Science and Engineering at Chalmers and the University of Gothenburg, funded by the Swedish Foundation for Strategic Research (SSF). My PhD is affiliated with <a href="https://wasp-sweden.org/">WASP</a> (Wallenberg AI, Autonomous Systems and Software Program). My PhD is supervised by <a href="https://www.nrgeas.eu/berger-cv/">Prof. Dr. Christian Berger</a> and <a href="https://scholar.google.com/citations?user=Vu8V-loAAAAJ&amp;hl=it">Dr. Taigo Maria Bonanni</a>. My current research focuses on AI agents.
+      I am an Industrial PhD Student at Einride, working with the Department of Computer Science and Engineering at Chalmers and the University of Gothenburg, funded by the Swedish Foundation for Strategic Research (SSF). My PhD is affiliated with <a href="https://wasp-sweden.org/">WASP</a> (Wallenberg AI, Autonomous Systems and Software Program). My PhD is supervised by <a href="https://www.nrgeas.eu/berger-cv/">Prof. Dr. Christian Berger</a> and <a href="https://scholar.google.com/citations?user=Vu8V-loAAAAJ&amp;hl=it">Dr. Taigo Maria Bonanni</a>. My current research focuses on AI agents, autonomous driving, and embodied intelligence.
   - >-
       Previously, I was a Principal Engineer in Robotics at HONOR and a Senior Machine Learning Engineer at DiDi Voyager.
   - >-
@@ -31,9 +31,8 @@ affiliation_rows:
   - [ssf, wasp]
 focus:
   - AI agents
-  - Robotics
-  - 3D perception
-  - Multi-modal learning
+  - Autonomous driving
+  - Embodied intelligence
 experience:
   - company: Einride
     logo: einride
