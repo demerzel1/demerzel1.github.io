@@ -7,6 +7,7 @@ Personal website for Zhaoxin Meng, Industrial PhD Student at Einride and Doctora
 - `_data/profile.yml`: primary content source for the home, research, and CV pages, including roles, education, publications, patents, and awards.
 - `_pages/about.md`: homepage introduction and section structure.
 - `_pages/publications.html`: research page.
+- `_data/profile.yml` → `news`: add news with a quoted ISO date (`YYYY-MM` or `YYYY-MM-DD`), display `label`, and `text` without a final period. Optional `url` and `link_label` add a link. The homepage automatically shows the latest six entries; `/news/` archives all entries by year, newest first.
 - `_pages/cv.md`: printable CV. The **Print / Save PDF** button opens the browser print dialog; no pre-generated or missing PDF is linked.
 - `_layouts/profile.html`: shared layout, navigation, and metadata.
 - `assets/css/profile.css`: responsive styles, reduced-motion support, and print layout.

@@ -1,0 +1,4 @@
+<li class="news-item">
+  <time datetime="{{ include.item.date | escape }}">{{ include.item.label | escape }}</time>
+  <p>{{ include.item.text }}{% if include.item.url and include.item.link_label %} <a href="{{ include.item.url | escape }}">{{ include.item.link_label }}</a>{% endif %}.</p>
+</li>

@@ -40,13 +40,11 @@ redirect_from:
   </div>
 </section>
 <section id="news" class="profile-section" aria-labelledby="news-title">
-  <h2 id="news-title">News</h2>
+  <div class="section-topline"><h2 id="news-title">News</h2><a href="{{ '/news/' | relative_url }}">All news →</a></div>
+  {% assign latest_news = profile.news | sort: 'date' | reverse %}
   <ul class="news-list">
-    {% for item in profile.news %}
-    <li class="news-item">
-      <time datetime="{{ item.date }}">{{ item.label }}</time>
-      <p>{{ item.text }} <a href="{{ item.url }}">{{ item.link_label }}</a>.</p>
-    </li>
+    {% for item in latest_news limit:6 %}
+    {% include news-item.html item=item %}
     {% endfor %}
   </ul>
 </section>

@@ -1,0 +1,23 @@
+---
+layout: profile
+title: All news
+permalink: /news/
+description: News and updates from Zhaoxin Meng, grouped by year.
+---
+<header class="page-intro">
+  <h1>All news</h1>
+  <p class="muted">Updates from my research and academic journey.</p>
+  <a href="{{ '/' | relative_url }}#news">← Back to home</a>
+</header>
+{% assign sorted_news = site.data.profile.news | sort: 'date' | reverse %}
+{% assign news_years = sorted_news | group_by_exp: 'item', 'item.date | slice: 0, 4' %}
+{% for year in news_years %}
+<section class="profile-section" aria-labelledby="news-{{ year.name }}">
+  <h2 id="news-{{ year.name }}">{{ year.name }}</h2>
+  <ul class="news-list">
+    {% for item in year.items %}
+    {% include news-item.html item=item %}
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
