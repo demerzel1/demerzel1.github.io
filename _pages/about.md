@@ -39,6 +39,17 @@ redirect_from:
     {% endfor %}
   </div>
 </section>
+<section id="news" class="profile-section" aria-labelledby="news-title">
+  <h2 id="news-title">News</h2>
+  <ul class="news-list">
+    {% for item in profile.news %}
+    <li class="news-item">
+      <time datetime="{{ item.date }}">{{ item.label }}</time>
+      <p>{{ item.text }} <a href="{{ item.url }}">{{ item.link_label }}</a>.</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
 <section id="experience" class="profile-section" aria-labelledby="experience-title">
   <div class="section-topline"><h2 id="experience-title">Experience</h2><a href="{{ '/cv/' | relative_url }}">Full CV</a></div>
   {% include profile-experience.html %}
@@ -47,9 +58,9 @@ redirect_from:
   <div class="section-topline"><h2 id="research-title">Selected publications</h2><a href="{{ '/publications/' | relative_url }}">All research</a></div>
   {% include profile-publications.html %}
 </section>
-<section class="profile-section" aria-labelledby="education-title">
-  <h2 id="education-title">Education</h2>
-  {% include profile-education.html %}
+<section id="education" class="profile-section" aria-labelledby="education-title">
+  <div class="education-map-heading"><div><p class="education-eyebrow">Education</p><h2 id="education-title">My educational journey.</h2></div><p>China & Sweden · 2015 — Present</p></div>
+  {% include education-pathway.html %}
 </section>
 <section class="profile-section" aria-labelledby="awards-title">
   <h2 id="awards-title">Awards</h2>

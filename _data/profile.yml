@@ -159,3 +159,10 @@ awards:
     year: 2017
 
 interests: I’m a photography enthusiast, with a particular love for street photography and capturing everyday moments.
+
+news:
+  - date: '2026-11'
+    label: Nov 2026
+    text: I have been admitted as an affiliated PhD student in
+    link_label: WASP
+    url: https://wasp-sweden.org/

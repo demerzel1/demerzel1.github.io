@@ -1,0 +1,26 @@
+<div class="education-pathway">
+  <div class="education-map-art" aria-hidden="true">
+    <img class="education-world" src="{{ '/images/education-world.svg' | relative_url }}" alt="" width="1000" height="540" loading="lazy">
+    <svg class="education-routes" viewBox="0 0 1000 540" fill="none">
+      <path class="education-route" d="M825 231 Q705 125 532 182 Q705 152 810 215 Q700 300 532 182"/>
+      <path class="education-leader" d="M440 160 L505 160 L532 182 M824 150 L810 215 M344 412 L430 412 L532 182 M826 412 L825 231"/>
+      <g class="education-pin"><circle cx="825" cy="231" r="11"/><circle cx="825" cy="231" r="4"/></g>
+      <g class="education-pin"><circle cx="810" cy="215" r="11"/><circle cx="810" cy="215" r="4"/></g>
+      <g class="education-pin education-pin--current"><circle cx="532" cy="182" r="19"/><circle cx="532" cy="182" r="10"/><circle cx="532" cy="182" r="4"/></g>
+    </svg>
+  </div>
+  <ol class="education-stops">
+    {% for school in site.data.profile.education reversed %}
+    {% assign org = site.data.organizations[school.logo] %}
+    <li class="education-stop education-stop--{{ school.logo }}">
+      <a class="education-school" href="{{ org.url }}">
+        {% include organization-logo.html key=school.logo %}
+        <div><p class="education-period">{{ school.period }}{% if school.logo == 'gu' %}<span class="education-current">Current</span>{% endif %}</p>
+        <h3>{{ school.institution }}</h3>
+        <p class="education-degree">{{ school.degree | replace: " · In progress", "" }}</p>
+        <p class="education-place">{% case school.logo %}{% when 'gu' %}Gothenburg, Sweden · Joint department with Chalmers{% when 'bupt' %}Beijing, China{% when 'miun' %}Sweden{% when 'dhu' %}Shanghai, China{% endcase %}</p></div>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</div>
