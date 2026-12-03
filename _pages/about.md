@@ -16,10 +16,12 @@ redirect_from:
       <p class="muted">{{ profile.location }}</p>
       <div class="profile-links">
         {% for link in profile.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
-        {% for email in profile.emails %}<a href="mailto:{{ email.address }}">{{ email.label }} email</a>{% endfor %}
       </div>
     </div>
     <img class="profile-portrait" src="{{ profile.portrait | relative_url }}" alt="Portrait of Zhaoxin Meng" width="420" height="564" fetchpriority="high">
+  </div>
+  <div class="profile-emails" aria-label="Email addresses">
+    {% for email in profile.emails %}<p><span class="muted">{{ email.label }}</span><a href="mailto:{{ email.address }}">{{ email.address }}</a></p>{% endfor %}
   </div>
   <div class="intro-bio biography">
     {% for paragraph in profile.about %}<p>{{ paragraph }}</p>{% endfor %}

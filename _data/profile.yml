@@ -9,8 +9,10 @@ location: Gothenburg, Sweden
 emails:
   - label: Personal
     address: zxmeng98@gmail.com
-  - label: University
+  - label: Chalmers
     address: zhaoxinm@chalmers.se
+  - label: GU
+    address: zhaoxin.meng@gu.se
 intro: I’m an Industrial PhD Student at Einride and a Doctoral Researcher at Chalmers and the University of Gothenburg, with a current research focus on AI agents, autonomous driving, and embodied intelligence.
 about:
   - >-
