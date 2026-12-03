@@ -35,6 +35,10 @@ strong { font-weight: 600; }
 .site-header nav a { color: var(--muted); }
 .site-header nav a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: 6px; }
 .intro, .page-intro { padding: 44px 0 34px; }
+.home .wrap { width: min(1000px, calc(100% - 64px)); }
+.home .intro { padding-top: 30px; }
+.intro-details { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 32px; align-items: start; margin-top: 24px; }
+.intro-copy > .muted { margin-top: 12px; font-size: 14px; }
 .intro-heading { display: grid; grid-template-columns: minmax(0, 1fr) 132px; align-items: center; gap: 36px; }
 .intro-identity { min-width: 0; }
 .profile-portrait { display: block; width: 132px; height: auto; border-radius: 8px; }
@@ -44,8 +48,8 @@ strong { font-weight: 600; }
 .intro-role { margin-top: 12px; font-size: 16px; }
 .intro > .muted { font-size: 14px; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 16px; font-size: 14px; }
-.intro-bio { margin-top: 26px; max-width: 800px; }
-.profile-emails { margin-top: 20px; font-size: 14px; }
+.intro-bio { max-width: 800px; }
+.profile-emails { margin-top: 14px; font-size: 14px; }
 .profile-emails p { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
 .profile-emails p + p { margin-top: 4px; }
 .profile-emails a { overflow-wrap: anywhere; justify-self: start; }
@@ -102,15 +106,14 @@ strong { font-weight: 600; }
 .affiliation-logos {
   display: grid;
   align-items: start;
-  gap: 20px;
-  margin-top: 28px;
-  padding: 24px 12px 18px;
+  gap: 22px;
+  padding: 20px 14px;
   background: #fafbfc;
   border: 1px solid var(--line);
   border-radius: 8px;
 }
-.affiliation-logo { display: flex; flex-direction: column; align-items: center; gap: 12px; color: var(--muted); text-align: center; font-size: 11px; line-height: 1.5; }
-.affiliation-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 20px; }
+.affiliation-logo { display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--muted); text-align: center; font-size: 11px; line-height: 1.5; }
+.affiliation-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 12px; }
 .affiliation-row--programs { grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(100%, 480px); margin-inline: auto; }
 .affiliation-logo img { display: block; width: min(144px, 100%); height: 52px; object-fit: contain; }
 .organization-row { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 18px; align-items: start; }
@@ -122,12 +125,23 @@ strong { font-weight: 600; }
 .internship-row { grid-template-columns: 40px minmax(0, 1fr); gap: 14px; }
 .internship-row .organization-logo { width: 40px; height: 40px; padding: 5px; border-radius: 6px; }
 
+@media (max-width: 800px) {
+  .intro-details { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .affiliation-logos { max-width: 480px; width: 100%; }
+}
+
 @media (max-width: 640px) {
   .news-item { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .news-item + .news-item { margin-top: 20px; }
   .intro-heading { grid-template-columns: minmax(0, 1fr) 96px; align-items: start; gap: 20px; }
   .profile-portrait { width: 96px; }
   .intro-heading .profile-links { gap: 8px 16px; }
+  .intro-heading .profile-emails { grid-column: 1 / -1; }
+  .intro-identity { display: contents; }
+  .intro-identity > h1, .intro-identity > .intro-role, .intro-identity > .muted, .intro-identity > .profile-links { grid-column: 1; }
+  .intro-heading { row-gap: 8px; }
+  .profile-portrait { grid-column: 2; grid-row: 1 / 5; }
+  .profile-links { margin-top: 4px; }
 
   .affiliation-logos { gap: 24px; padding: 22px 16px; }
   .affiliation-row { gap: 12px; }
@@ -136,7 +150,7 @@ strong { font-weight: 600; }
   .internship-row { grid-template-columns: 36px minmax(0, 1fr); }
   .internship-row .organization-logo { width: 36px; height: 36px; }
 
-  .wrap { width: calc(100% - 40px); }
+  .wrap, .home .wrap { width: calc(100% - 40px); }
   .site-header { padding: 20px 0; gap: 16px; }
   .site-header nav { gap: 18px; }
   .wordmark { font-size: 13px; }
@@ -156,7 +170,7 @@ strong { font-weight: 600; }
   .intro-heading { grid-template-columns: minmax(0, 1fr) 80px; gap: 16px; }
   .profile-portrait { width: 80px; }
 
-  .wrap { width: calc(100% - 32px); }
+  .wrap, .home .wrap { width: calc(100% - 32px); }
   .site-header nav { gap: 13px; font-size: 12px; }
 }
 

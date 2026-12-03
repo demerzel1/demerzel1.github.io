@@ -17,16 +17,19 @@ redirect_from:
       <div class="profile-links">
         {% for link in profile.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
       </div>
-    </div>
-    <img class="profile-portrait" src="{{ profile.portrait | relative_url }}" alt="Portrait of Zhaoxin Meng" width="420" height="564" fetchpriority="high">
-  </div>
   <div class="profile-emails" aria-label="Email addresses">
     {% for email in profile.emails %}<p><span class="muted">{{ email.label }}</span><a href="mailto:{{ email.address }}">{{ email.address }}</a></p>{% endfor %}
   </div>
+    </div>
+    <img class="profile-portrait" src="{{ profile.portrait | relative_url }}" alt="Portrait of Zhaoxin Meng" width="420" height="564" fetchpriority="high">
+  </div>
+  <div class="intro-details">
+  <div class="intro-copy">
   <div class="intro-bio biography">
     {% for paragraph in profile.about %}<p>{{ paragraph }}</p>{% endfor %}
   </div>
   <p class="muted">My background spans robotics, autonomous driving, 3D perception, and multi-modal learning.</p>
+  </div>
   <div class="affiliation-logos" aria-label="Research institutions and funding">
     {% for row in profile.affiliation_rows %}
     <div class="affiliation-row{% if forloop.last %} affiliation-row--programs{% endif %}">
@@ -39,6 +42,7 @@ redirect_from:
     {% endfor %}
     </div>
     {% endfor %}
+  </div>
   </div>
 </section>
 <section id="news" class="profile-section" aria-labelledby="news-title">
